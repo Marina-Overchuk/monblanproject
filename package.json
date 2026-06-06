@@ -1,0 +1,22 @@
+{
+  "name": "monblanproject",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "nunjucks": "^3.2.4",
+    "sass": "^1.89.0",
+    "vite": "^6.3.5",
+    "vite-plugin-html": "^3.2.2",
+    "vite-plugin-multi-pages": "^0.0.14"
+  },
+  "dependencies": {
+    "animate.css": "^4.1.1",
+    "flatpickr": "^4.6.13"
+  }
+}
